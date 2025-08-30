@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<script src="codigo.js"></script>
+<html lang="es-PE">
+  <head>
+    <!-- ================= META BÁSICAS ================= -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panadería Delicia - Arte y Tradición en Cada Bocado</title>
+    <meta
+      name="description"
+      content="Panadería Delicia en Huancan, Junín: panes y pasteles artesanales con ingredientes de la más alta calidad. Tradición desde 1990. Conoce nuestras especialidades."
+    />
+    <meta
+      name="keywords"
+      content="panadería, pastelería, pan artesanal, tortas, dulces, Junín, Huancan, Perú"
+    />
+    <meta name="author" content="Panadería Delicia" />
+
+    <!-- ================= OPEN GRAPH PARA REDES ================= -->
+    <meta
+      property="og:title"
+      content="Panadería Delicia - Tradición en cada bocado"
+    />
+    <meta
+      property="og:description"
+      content="Disfruta de panes, tortas y dulces artesanales en la mejor panadería de Junín."
+    />
+    <meta property="og:image" content="img/og-panaderia.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_PE" />
+
+    <!-- ================= CSS / JS ================= -->
+    <link rel="stylesheet" href="estilos.css" />
+    <script src="codigo.js" defer></script>
+  </head>
+  <body id="inicio">
+    <!-- ================= HEADER ================= -->
+    <header class="hero">
+      <nav class="nav-bar" aria-label="Menú principal">
+        <a href="#inicio" class="logo" aria-label="Ir al inicio">
+          <img
+            src="img/logo.svg"
+            alt="Logo Panadería Delicia"
+            width="80"
+            height="80"
+          />
+          <span class="sr-only">Panadería Delicia</span>
+        </a>
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos-estrella">Especialidades</a></li>
+          <li><a href="#nosotros">Nuestra Historia</a></li>
+          <li><a href="#testimonios">Reseñas</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#promociones">Promociones</a></li>
+          <li><a href="#preguntas-frecuentes">FAQ</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li><a href="Compras.html" class="btn-tienda">Tienda Online</a></li>
+        </ul>
+      </nav>
+      <div class="hero-content">
+        <h1>Panadería Delicia</h1>
+        <h2>El Legado del Sabor en Junín</h2>
+        <p>Donde la tradición se hornea a la perfección.</p>
+        <a class="btn-productos" href="Compras.html"
+          >Conoce nuestras especialidades</a
+        >
+      </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main>
+      <!-- ====== PRODUCTOS ESTRELLA ====== -->
+      <section
+        id="productos-estrella"
+        class="productos-estrella"
+        aria-labelledby="titulo-productos"
+      >
+        <h2 id="titulo-productos">Nuestras Obras Maestras</h2>
+        <p class="section-description">
+          Selección exclusiva de productos que definen nuestra tradición y
+          excelencia.
+        </p>
+        <div class="grid-productos">
+          <!-- Producto 1 -->
+          <article class="card producto-destacado">
+            <figure>
+              <img
+                src="img/pan.jpg"
+                alt="Pan artesanal de masa madre de 7 granos"
+                loading="lazy"
+              />
+              <figcaption>Pan de Masa Madre</figcaption>
+            </figure>
+            <h3>Pan de Masa Madre</h3>
+            <p>
+              Fermentado 24 horas con masa madre original de 1990. Corteza
+              crujiente e interior aireado: perfección artesanal.
+            </p>
+            <span class="price">S/ 4.00</span>
+            <a href="Compras.html#panes" class="btn-comprar">Comprar</a>
+          </article>
+
+          <!-- Producto 2 -->
+          <article class="card producto-destacado">
+            <figure>
+              <img
+                src="img/bizcocho.jpg"
+                alt="Bizcocho de vainilla con aroma suave"
+                loading="lazy"
+              />
+              <figcaption>Bizcocho de Vainilla</figcaption>
+            </figure>
+            <h3>Bizcocho de Vainilla</h3>
+            <p>
+              Suave y esponjoso, hecho con vainilla de alta calidad. Un clásico
+              que despierta recuerdos familiares.
+            </p>
+            <span class="price">S/ 10.00</span>
+            <a href="Compras.html#pasteles" class="btn-comprar">Comprar</a>
+          </article>
+
+          <!-- Producto 3 -->
+          <article class="card producto-destacado">
+            <figure>
+              <img
+                src="img/pizzascaseras.jpg"
+                alt="Pizza artesanal con masa de 48 horas"
+                loading="lazy"
+              />
+              <figcaption>Pizza Artesanal</figcaption>
+            </figure>
+            <h3>Pizza Artesanal</h3>
+            <p>
+              Masa reposada 48 horas, salsa de tomate natural y quesos selectos.
+              Cada pizza es una experiencia única.
+            </p>
+            <span class="price">S/ 15.00</span>
+            <a href="Compras.html#pizzas" class="btn-comprar">Comprar</a>
+          </article>
+
+          <!-- Producto 4 -->
+          <article class="card producto-destacado">
+            <figure>
+              <img
+                src="img/pionono.jpg"
+                alt="Pionono relleno con manjar artesanal"
+                loading="lazy"
+              />
+              <figcaption>Pionono Clásico</figcaption>
+            </figure>
+            <h3>Pionono Clásico</h3>
+            <p>
+              Bizcocho suave con manjar artesanal. Una receta con historia,
+              reinterpretada con excelencia.
+            </p>
+            <span class="price">S/ 12.00</span>
+            <a href="Compras.html#dulces" class="btn-comprar">Comprar</a>
+          </article>
+        </div>
+        <div class="cta-productos">
+          <a href="Compras.html" class="btn-tienda-cta">Ver todo el catálogo</a>
+        </div>
+      </section>
+
+      <!-- ====== NOSOTROS ====== -->
+      <section id="nosotros" class="nosotros">
+        <h2>Nuestra Historia</h2>
+        <p>
+          Fundada en 1990 en Huancan por Don José López, Panadería Delicia honra
+          la tradición panadera peruana con técnicas ancestrales y control de
+          calidad riguroso.
+        </p>
+        <div class="nosotros-details">
+          <article class="detail-item">
+            <img
+              src="img/maestro-panadero.jpg"
+              alt="Maestro panadero elaborando pan"
+              loading="lazy"
+            />
+            <h3>El Arte del Maestro</h3>
+            <p>Panaderos artesanos con experiencia y amor por su oficio.</p>
+          </article>
+          <article class="detail-item">
+            <img
+              src="img/ingredientes.jpg"
+              alt="Ingredientes frescos seleccionados"
+              loading="lazy"
+            />
+            <h3>Ingredientes de Excelencia</h3>
+            <p>
+              Seleccionamos ingredientes frescos y locales para un sabor
+              auténtico.
+            </p>
+          </article>
+          <article class="detail-item">
+            <img
+              src="img/horno-artesanal.jpg"
+              alt="Horno artesanal tradicional"
+              loading="lazy"
+            />
+            <h3>Proceso Artesanal</h3>
+            <p>
+              Cada pieza respeta los tiempos de fermentación y cocción
+              perfectos.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====== PROMOCIONES ====== -->
+      <section id="promociones" class="promociones">
+        <h2>Promociones y Ofertas Exclusivas</h2>
+        <p class="section-description">
+          Aprovecha descuentos especiales y disfruta más por menos.
+        </p>
+        <div class="grid-promos">
+          <article class="promo-card">
+            <img
+              src="img/oferta-pan.jpg"
+              alt="Oferta pan artesanal"
+              loading="lazy"
+            />
+            <h3>Pan del Día</h3>
+            <p>¡Lleva 3 panes y paga solo 2!</p>
+            <a href="Compras.html" class="btn-promo">Aprovechar</a>
+          </article>
+          <article class="promo-card">
+            <img
+              src="img/oferta-torta.jpg"
+              alt="Descuento en tortas de celebración"
+              loading="lazy"
+            />
+            <h3>¡20% de descuento!</h3>
+            <p>En tu primera compra de una torta para celebraciones.</p>
+            <a href="Compras.html" class="btn-promo">Aplicar ahora</a>
+          </article>
+          <article class="promo-card">
+            <img
+              src="img/descuento-cumple.jpg"
+              alt="Descuento especial de cumpleaños"
+              loading="lazy"
+            />
+            <h3>Club de Clientes</h3>
+            <p>Regístrate y recibe 15% en tu cumpleaños.</p>
+            <a href="Compras.html" class="btn-promo">Registrarme</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====== GALERÍA ====== -->
+      <section id="galeria" class="galeria">
+        <h2>Galería: Momentos de Sabor</h2>
+        <p class="section-description">
+          Una muestra visual de la pasión en cada producto.
+        </p>
+        <div class="grid-galeria">
+          <figure>
+            <img
+              src="img/galeria/1.jpg"
+              alt="Pan recién horneado"
+              loading="lazy"
+            />
+            <figcaption>Pan recién salido del horno</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="img/galeria/2.jpg"
+              alt="Pasteles exquisitos"
+              loading="lazy"
+            />
+            <figcaption>Pasteles artesanales</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="img/galeria/3.jpg"
+              alt="Selección de postres variados"
+              loading="lazy"
+            />
+            <figcaption>Postres variados</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="img/galeria/4.jpg"
+              alt="Panes diversos en vitrina"
+              loading="lazy"
+            />
+            <figcaption>Variedad de panes</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="img/galeria/5.jpg"
+              alt="Interior de la panadería"
+              loading="lazy"
+            />
+            <figcaption>Ambiente cálido en la panadería</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="img/galeria/6.jpg"
+              alt="Bizcocho con café"
+              loading="lazy"
+            />
+            <figcaption>Bizcocho acompañado de café</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ====== TESTIMONIOS ====== -->
+      <section id="testimonios" class="testimonios">
+        <h2>La Voz de Nuestros Clientes</h2>
+        <div class="grid-testimonios">
+          <article class="testimonio-card">
+            <blockquote>
+              "El pan de masa madre es una joya. Se siente el cuidado y la
+              tradición en cada mordida."
+            </blockquote>
+            <p class="autor">- Juan V., cliente frecuente</p>
+          </article>
+          <article class="testimonio-card">
+            <blockquote>
+              "El Pionono de Panadería Delicia es otro nivel. Su sabor y textura
+              son inigualables."
+            </blockquote>
+            <p class="autor">- Valeria R., amante de los dulces</p>
+          </article>
+          <article class="testimonio-card">
+            <blockquote>
+              "Más que una panadería, un lugar para deleitarse. Cada visita es
+              una experiencia."
+            </blockquote>
+            <p class="autor">- Sofía P., nueva clienta</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====== FAQ ====== -->
+      <section id="preguntas-frecuentes" class="faq">
+        <h2>Preguntas Frecuentes</h2>
+        <div class="faq-container">
+          <article class="faq-item">
+            <button class="faq-pregunta" aria-expanded="false">
+              ¿Con cuántos años de experiencia cuentan?
+            </button>
+            <div class="faq-respuesta">
+              <p>
+                Más de 30 años de tradición y perfeccionamiento constante en
+                nuestro arte panadero.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-pregunta" aria-expanded="false">
+              ¿Utilizan ingredientes orgánicos?
+            </button>
+            <div class="faq-respuesta">
+              <p>
+                Sí, usamos harina de molino local y frutas de temporada de
+                origen orgánico.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-pregunta" aria-expanded="false">
+              ¿Ofrecen catering para eventos?
+            </button>
+            <div class="faq-respuesta">
+              <p>
+                Contamos con servicio especializado para bodas, cumpleaños y
+                eventos corporativos.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-pregunta" aria-expanded="false">
+              ¿Hacen envíos en toda la región?
+            </button>
+            <div class="faq-respuesta">
+              <p>
+                Sí, delivery en toda la región de Junín. El costo varía según la
+                distancia.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====== UBICACIÓN ====== -->
+      <section id="ubicacion" class="ubicacion">
+        <h2>Visítanos en nuestra panadería</h2>
+        <p class="section-description">
+          Estamos en Huancan, el corazón del sabor artesanal.
+        </p>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12..."
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            title="Mapa Panadería Delicia en Huancan"
+          >
+          </iframe>
+        </div>
+      </section>
+
+      <!-- ====== CONTACTO ====== -->
+      <section id="contacto" class="contacto">
+        <h2>¿Buscas un sabor especial?</h2>
+        <p>Contáctanos para pedidos personalizados o eventos.</p>
+        <a href="Compras.html" class="btn-cta-final">Ir a la Tienda Online</a>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Contacto</h3>
+          <p>📞 +51 987 654 321</p>
+          <p>📧 contacto@panaderiadelicia.com</p>
+          <p>📍 Calle Los Girasoles 123, Huancan, Junín</p>
+        </div>
+        <div class="footer-section">
+          <h3>Redes Sociales</h3>
+          <ul class="social-media">
+            <li><a href="#" target="_blank">Facebook</a></li>
+            <li><a href="#" target="_blank">Instagram</a></li>
+            <li><a href="#" target="_blank">TikTok</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Explora</h3>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos-estrella">Especialidades</a></li>
+            <li><a href="#nosotros">Nuestra Historia</a></li>
+            <li><a href="#testimonios">Reseñas</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copy">
+          &copy; 2025 Panadería Delicia. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

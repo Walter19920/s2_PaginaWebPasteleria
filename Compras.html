@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<script src="carrito.js"></script>
+<html lang="es-PE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Online | Panadería Delicia</title>
+    <meta
+      name="description"
+      content="Compra panes, tortas, queques y postres artesanales de lujo en nuestra tienda online. Productos frescos y de alta calidad."
+    />
+    <meta
+      name="keywords"
+      content="panadería online, comprar pan, tortas, queques, postres, delivery Huancan"
+    />
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+    <link rel="stylesheet" href="estilos.css" />
+    <script src="codigo.js" defer></script>
+  </head>
+  <body>
+    <header class="header-tienda">
+      <nav class="nav-bar" aria-label="Navegación de la tienda">
+        <a href="index.html" class="logo">
+          <h1>Panadería Delicia</h1>
+        </a>
+        <ul class="menu-tienda">
+          <li><a href="#panes">Panes</a></li>
+          <li><a href="#queques">Queques</a></li>
+          <li><a href="#tortas">Tortas</a></li>
+          <li><a href="#postres">Postres</a></li>
+        </ul>
+        <a href="#carrito" class="btn-carrito">
+          <span class="sr-only">Ver carrito de compras</span>
+          <img src="img/icon-carrito.svg" alt="Icono de carrito de compras" />
+          <span class="item-count">0</span>
+        </a>
+      </nav>
+      <div class="hero-tienda">
+        <h2>Un Mundo de Sabores a un Clic</h2>
+        <p>Selecciona tus delicias, y nosotros nos encargamos del resto.</p>
+      </div>
+    </header>
+
+    <main class="main-tienda">
+      <section id="productos" class="productos-catalogo">
+        <section id="panes" class="categoria-productos">
+          <h2>Panes Artesanales</h2>
+          <p class="categoria-descripcion">
+            Panes horneados a diario con masa madre y granos selectos.
+          </p>
+          <div class="grid-productos">
+            <article class="product-card" data-id="pan-masa-madre">
+              <img src="img/pan.jpg" alt="Pan de Masa Madre" loading="lazy" />
+              <h3>Pan de Masa Madre</h3>
+              <p class="precio">S/ 4.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">15</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (250)</span>
+                </div>
+                <p class="opiniones">
+                  "La mejor opción para desayunos saludables."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="baguette">
+              <img
+                src="img/baguette.jpg"
+                alt="Baguette Rústica"
+                loading="lazy"
+              />
+              <h3>Baguette Rústica</h3>
+              <p class="precio">S/ 3.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">20</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (180)</span>
+                </div>
+                <p class="opiniones">
+                  "Perfecta para sándwiches y bruschettas."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-centeno">
+              <img
+                src="img/pan-centeno.jpg"
+                alt="Pan de Centeno"
+                loading="lazy"
+              />
+              <h3>Pan de Centeno</h3>
+              <p class="precio">S/ 5.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">12</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (150)</span>
+                </div>
+                <p class="opiniones">"Un sabor intenso y delicioso."</p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-multigrano">
+              <img
+                src="img/pan-multigrano.jpg"
+                alt="Pan Multigrano"
+                loading="lazy"
+              />
+              <h3>Pan Multigrano</h3>
+              <p class="precio">S/ 5.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">18</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (210)</span>
+                </div>
+                <p class="opiniones">
+                  "Crujiente y lleno de fibra, me encanta."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-ciabatta">
+              <img
+                src="img/pan-ciabatta.jpg"
+                alt="Pan Ciabatta"
+                loading="lazy"
+              />
+              <h3>Pan Ciabatta</h3>
+              <p class="precio">S/ 2.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">25</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (190)</span>
+                </div>
+                <p class="opiniones">
+                  "Ideal para acompañar pastas y ensaladas."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="focaccia-romero">
+              <img
+                src="img/focaccia.jpg"
+                alt="Focaccia de Romero"
+                loading="lazy"
+              />
+              <h3>Focaccia de Romero</h3>
+              <p class="precio">S/ 7.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">10</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (80)</span>
+                </div>
+                <p class="opiniones">
+                  "El aroma y sabor del romero son espectaculares."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-campesino">
+              <img
+                src="img/pan-campesino.jpg"
+                alt="Pan Campesino"
+                loading="lazy"
+              />
+              <h3>Pan Campesino</h3>
+              <p class="precio">S/ 6.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">10</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (75)</span>
+                </div>
+                <p class="opiniones">
+                  "Un pan con historia, perfecto para untar."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-chocolate">
+              <img
+                src="img/pan-chocolate.jpg"
+                alt="Pan de Chocolate"
+                loading="lazy"
+              />
+              <h3>Pan de Chocolate</h3>
+              <p class="precio">S/ 4.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">15</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (120)</span>
+                </div>
+                <p class="opiniones">"La dulzura perfecta para mi tarde."</p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-quinua">
+              <img
+                src="img/pan-quinua.jpg"
+                alt="Pan de Quinua"
+                loading="lazy"
+              />
+              <h3>Pan de Quinua</h3>
+              <p class="precio">S/ 5.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">10</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (90)</span>
+                </div>
+                <p class="opiniones">
+                  "Nutritivo y sabroso, una excelente elección."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-integral">
+              <img
+                src="img/pan-integral.jpg"
+                alt="Pan Integral"
+                loading="lazy"
+              />
+              <h3>Pan Integral</h3>
+              <p class="precio">S/ 5.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">0</span></p>
+                <p class="disponibilidad no-disponible">Agotado</p>
+              </div>
+              <button class="btn-agregar" disabled>Añadir al carrito</button>
+            </article>
+          </div>
+        </section>
+
+        <section id="queques" class="categoria-productos">
+          <h2>Queques y Bizcochos</h2>
+          <p class="categoria-descripcion">
+            Esponjosos y húmedos. La compañía perfecta para tu café.
+          </p>
+          <div class="grid-productos">
+            <article class="product-card" data-id="queque-marmoleado">
+              <img
+                src="img/queque-marmoleado.jpg"
+                alt="Queque Marmoleado"
+                loading="lazy"
+              />
+              <h3>Queque Marmoleado</h3>
+              <p class="precio">S/ 10.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">15</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (100)</span>
+                </div>
+                <p class="opiniones">
+                  "La combinación perfecta de vainilla y chocolate."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="bizcocho-limon">
+              <img
+                src="img/bizcocho-limon.jpg"
+                alt="Bizcocho de Limón"
+                loading="lazy"
+              />
+              <h3>Bizcocho de Limón</h3>
+              <p class="precio">S/ 12.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">10</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (70)</span>
+                </div>
+                <p class="opiniones">
+                  "Sabor fresco y cítrico, ideal para el verano."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="queque-zanahoria">
+              <img
+                src="img/queque-zanahoria.jpg"
+                alt="Queque de Zanahoria"
+                loading="lazy"
+              />
+              <h3>Queque de Zanahoria</h3>
+              <p class="precio">S/ 15.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">0</span></p>
+                <p class="disponibilidad no-disponible">Agotado</p>
+              </div>
+              <button class="btn-agregar" disabled>Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="bizcocho-platano">
+              <img
+                src="img/bizcocho-platano.jpg"
+                alt="Bizcocho de Plátano"
+                loading="lazy"
+              />
+              <h3>Bizcocho de Plátano</h3>
+              <p class="precio">S/ 11.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">8</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (65)</span>
+                </div>
+                <p class="opiniones">
+                  "Húmedo y con un sabor casero inigualable."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="queque-naranja">
+              <img
+                src="img/queque-naranja.jpg"
+                alt="Queque de Naranja"
+                loading="lazy"
+              />
+              <h3>Queque de Naranja</h3>
+              <p class="precio">S/ 10.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">12</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (80)</span>
+                </div>
+                <p class="opiniones">
+                  "El glaseado de naranja le da un toque especial."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+          </div>
+        </section>
+
+        <section id="tortas" class="categoria-productos">
+          <h2>Tortas de Celebración</h2>
+          <p class="categoria-descripcion">
+            Obras de arte para tus momentos más especiales.
+          </p>
+          <div class="grid-productos">
+            <article class="product-card" data-id="torta-chocolate">
+              <img
+                src="img/torta-chocolate.jpg"
+                alt="Torta de Chocolate Fudge"
+                loading="lazy"
+              />
+              <h3>Torta de Chocolate Fudge</h3>
+              <p class="precio">S/ 55.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">5</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (150)</span>
+                </div>
+                <p class="opiniones">
+                  "Simplemente la mejor torta de chocolate que he probado."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="torta-red-velvet">
+              <img
+                src="img/torta-red-velvet.jpg"
+                alt="Torta Red Velvet"
+                loading="lazy"
+              />
+              <h3>Torta Red Velvet</h3>
+              <p class="precio">S/ 65.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">3</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (110)</span>
+                </div>
+                <p class="opiniones">
+                  "La crema de queso es espectacular. Muy elegante."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="torta-tres-leches">
+              <img
+                src="img/torta-tres-leches.jpg"
+                alt="Torta Tres Leches"
+                loading="lazy"
+              />
+              <h3>Torta Tres Leches</h3>
+              <p class="precio">S/ 45.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">7</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (90)</span>
+                </div>
+                <p class="opiniones">
+                  "Húmeda y dulce, un clásico que nunca falla."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="torta-helada">
+              <img
+                src="img/tortahelada.jpg"
+                alt="Torta Helada de Fresa"
+                loading="lazy"
+              />
+              <h3>Torta Helada de Fresa</h3>
+              <p class="precio">S/ 40.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">6</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (85)</span>
+                </div>
+                <p class="opiniones">
+                  "Refrescante y deliciosa, ideal para celebraciones."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="torta-oreo">
+              <img
+                src="img/torta-oreo.jpg"
+                alt="Torta de Oreo"
+                loading="lazy"
+              />
+              <h3>Torta de Oreo</h3>
+              <p class="precio">S/ 50.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">0</span></p>
+                <p class="disponibilidad no-disponible">Agotado</p>
+              </div>
+              <button class="btn-agregar" disabled>Añadir al carrito</button>
+            </article>
+          </div>
+        </section>
+
+        <section id="postres" class="categoria-productos">
+          <h2>Postres Clásicos</h2>
+          <p class="categoria-descripcion">
+            Pequeñas delicias para endulzar tu día.
+          </p>
+          <div class="grid-productos">
+            <article class="product-card" data-id="pionono">
+              <img src="img/pionono.jpg" alt="Pionono Clásico" loading="lazy" />
+              <h3>Pionono Clásico</h3>
+              <p class="precio">S/ 12.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">18</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (95)</span>
+                </div>
+                <p class="opiniones">
+                  "La receta original con el mejor manjar."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="piedemanzana">
+              <img
+                src="img/piedemanzana.jpg"
+                alt="Pie de Manzana"
+                loading="lazy"
+              />
+              <h3>Pie de Manzana</h3>
+              <p class="precio">S/ 10.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">15</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (80)</span>
+                </div>
+                <p class="opiniones">
+                  "Una corteza crujiente y un relleno muy bien logrado."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="empanada-manjar">
+              <img
+                src="img/empanada-manjar.jpg"
+                alt="Empanada de Manjar"
+                loading="lazy"
+              />
+              <h3>Empanada de Manjar</h3>
+              <p class="precio">S/ 4.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">20</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (120)</span>
+                </div>
+                <p class="opiniones">"Un bocado celestial, me pide otra."</p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="brownie">
+              <img
+                src="img/brownie.jpg"
+                alt="Brownie de Chocolate"
+                loading="lazy"
+              />
+              <h3>Brownie de Chocolate</h3>
+              <p class="precio">S/ 6.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">10</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (150)</span>
+                </div>
+                <p class="opiniones">
+                  "El mejor brownie que he comido. ¡Recomendado!"
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="alfajor">
+              <img
+                src="img/alfajor.jpg"
+                alt="Alfajor de Maicena"
+                loading="lazy"
+              />
+              <h3>Alfajor de Maicena</h3>
+              <p class="precio">S/ 3.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">0</span></p>
+                <p class="disponibilidad no-disponible">Agotado</p>
+              </div>
+              <button class="btn-agregar" disabled>Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="berlinas">
+              <img
+                src="img/berlinas.jpg"
+                alt="Berlina de Crema"
+                loading="lazy"
+              />
+              <h3>Berlina de Crema</h3>
+              <p class="precio">S/ 5.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">15</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (60)</span>
+                </div>
+                <p class="opiniones">"Suaves y rellenas con la mejor crema."</p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-mantequilla">
+              <img
+                src="img/pan-mantequilla.jpg"
+                alt="Pan de Mantequilla"
+                loading="lazy"
+              />
+              <h3>Pan de Mantequilla</h3>
+              <p class="precio">S/ 2.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">30</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (180)</span>
+                </div>
+                <p class="opiniones">"La masa es increíble, muy versátil."</p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="torta-lucuma">
+              <img
+                src="img/torta-lucuma.jpg"
+                alt="Torta de Lúcuma"
+                loading="lazy"
+              />
+              <h3>Torta de Lúcuma</h3>
+              <p class="precio">S/ 60.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">4</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (50)</span>
+                </div>
+                <p class="opiniones">
+                  "El sabor de la lúcuma es muy auténtico."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-pizza">
+              <img src="img/pan-pizza.jpg" alt="Pan Pizza" loading="lazy" />
+              <h3>Pan Pizza</h3>
+              <p class="precio">S/ 5.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">20</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (95)</span>
+                </div>
+                <p class="opiniones">
+                  "Ideal para un snack rápido y delicioso."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-frances">
+              <img src="img/pan-frances.jpg" alt="Pan Francés" loading="lazy" />
+              <h3>Pan Francés</h3>
+              <p class="precio">S/ 1.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">50</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (300)</span>
+                </div>
+                <p class="opiniones">"El pan de cada día, siempre fresco."</p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pastel-chocolate">
+              <img
+                src="img/pastel-chocolate.jpg"
+                alt="Pastel de Chocolate"
+                loading="lazy"
+              />
+              <h3>Pastel de Chocolate</h3>
+              <p class="precio">S/ 18.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">10</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (70)</span>
+                </div>
+                <p class="opiniones">"Suave y con un intenso sabor a cacao."</p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="muffin-arándanos">
+              <img
+                src="img/muffin-arandanos.jpg"
+                alt="Muffin de Arándanos"
+                loading="lazy"
+              />
+              <h3>Muffin de Arándanos</h3>
+              <p class="precio">S/ 7.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">20</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (55)</span>
+                </div>
+                <p class="opiniones">
+                  "Lleno de arándanos, delicioso y saludable."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="croissant-almendras">
+              <img
+                src="img/croissant-almendras.jpg"
+                alt="Croissant de Almendras"
+                loading="lazy"
+              />
+              <h3>Croissant de Almendras</h3>
+              <p class="precio">S/ 6.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">12</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (80)</span>
+                </div>
+                <p class="opiniones">
+                  "Capas crujientes y un relleno de almendras exquisito."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="roll-canela">
+              <img
+                src="img/roll-canela.jpg"
+                alt="Roll de Canela"
+                loading="lazy"
+              />
+              <h3>Roll de Canela</h3>
+              <p class="precio">S/ 8.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">10</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (65)</span>
+                </div>
+                <p class="opiniones">"El glaseado es el toque perfecto."</p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-chocolate-blanco">
+              <img
+                src="img/pan-chocolate-blanco.jpg"
+                alt="Pan de Chocolate Blanco"
+                loading="lazy"
+              />
+              <h3>Pan de Chocolate Blanco</h3>
+              <p class="precio">S/ 5.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">15</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (75)</span>
+                </div>
+                <p class="opiniones">
+                  "Una variante deliciosa y menos empalagosa."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="bizcocho-coco">
+              <img
+                src="img/bizcocho-coco.jpg"
+                alt="Bizcocho de Coco"
+                loading="lazy"
+              />
+              <h3>Bizcocho de Coco</h3>
+              <p class="precio">S/ 13.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">10</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (45)</span>
+                </div>
+                <p class="opiniones">
+                  "La textura es perfecta y el sabor a coco es muy natural."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="torta-cafe">
+              <img
+                src="img/torta-cafe.jpg"
+                alt="Torta de Café"
+                loading="lazy"
+              />
+              <h3>Torta de Café</h3>
+              <p class="precio">S/ 58.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">2</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (60)</span>
+                </div>
+                <p class="opiniones">
+                  "Un sabor intenso a café, ideal para los amantes de esta
+                  bebida."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="postre-tres-leches">
+              <img
+                src="img/postre-tres-leches.jpg"
+                alt="Postre de Tres Leches"
+                loading="lazy"
+              />
+              <h3>Postre de Tres Leches</h3>
+              <p class="precio">S/ 8.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">15</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (90)</span>
+                </div>
+                <p class="opiniones">
+                  "Una porción individual perfecta, muy húmeda."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="galletas-avena">
+              <img
+                src="img/galletas-avena.jpg"
+                alt="Galletas de Avena"
+                loading="lazy"
+              />
+              <h3>Galletas de Avena</h3>
+              <p class="precio">S/ 4.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">30</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (100)</span>
+                </div>
+                <p class="opiniones">
+                  "Ligeras y saludables. ¡No puedo parar de comerlas!"
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="pan-aceitunas">
+              <img
+                src="img/pan-aceitunas.jpg"
+                alt="Pan de Aceitunas"
+                loading="lazy"
+              />
+              <h3>Pan de Aceitunas</h3>
+              <p class="precio">S/ 6.50</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">10</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️ (40)</span>
+                </div>
+                <p class="opiniones">
+                  "El sabor de las aceitunas es intenso y delicioso."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="minipizzas">
+              <img src="img/minipizzas.jpg" alt="Mini Pizzas" loading="lazy" />
+              <h3>Mini Pizzas</h3>
+              <p class="precio">S/ 15.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">8</span></p>
+                <div class="valoracion">
+                  <span>⭐️⭐️⭐️⭐️⭐️ (70)</span>
+                </div>
+                <p class="opiniones">
+                  "Perfectas para un evento o para los niños."
+                </p>
+              </div>
+              <button class="btn-agregar">Añadir al carrito</button>
+            </article>
+            <article class="product-card" data-id="paneton-clasico">
+              <img
+                src="img/paneton-clasico.jpg"
+                alt="Panetón Clásico"
+                loading="lazy"
+              />
+              <h3>Panetón Clásico</h3>
+              <p class="precio">S/ 35.00</p>
+              <div class="detalles-producto">
+                <p class="stock">Stock: <span class="stock-value">0</span></p>
+                <p class="disponibilidad no-disponible">
+                  Agotado por temporada
+                </p>
+              </div>
+              <button class="btn-agregar" disabled>Añadir al carrito</button>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <aside id="carrito" class="carrito-container">
+        <div class="carrito-resumen">
+          <h2>Tu Carrito de Compras</h2>
+          <div class="carrito-items"></div>
+
+          <div class="cupon-section">
+            <label for="cupon-code">¿Tienes un cupón?</label>
+            <input
+              type="text"
+              id="cupon-code"
+              name="cupon-code"
+              placeholder="Introduce tu cupón"
+            />
+            <button id="aplicar-cupon">Aplicar</button>
+            <p class="cupon-message"></p>
+          </div>
+
+          <div class="resumen-precios">
+            <div class="subtotal">
+              <span>Subtotal:</span>
+              <span class="subtotal-valor">S/ 0.00</span>
+            </div>
+            <div class="descuento">
+              <span>Descuento:</span>
+              <span class="descuento-valor">S/ 0.00</span>
+            </div>
+            <div class="total">
+              <span>Total:</span>
+              <span class="total-valor">S/ 0.00</span>
+            </div>
+          </div>
+
+          <div class="carrito-acciones">
+            <button class="btn-checkout">Proceder al Pago</button>
+            <button class="btn-vaciar-carrito">Vaciar Carrito</button>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer-tienda">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Contacto</h3>
+          <p>📞 +51 987 654 321</p>
+          <p>📧 contacto@panaderiadelicia.com</p>
+          <p>📍 Calle Los Girasoles 123, Huancan, Junín</p>
+        </div>
+        <div class="footer-section">
+          <h3>Navegación</h3>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="#panes">Panes</a></li>
+            <li><a href="#tortas">Tortas</a></li>
+            <li><a href="#postres">Postres</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copy">
+          &copy; 2025 Panadería Delicia. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
